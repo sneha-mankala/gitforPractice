@@ -1,3 +1,2 @@
-x = int(input("Enter input:"))
 print("Hello world")
-
+print("Hello Again")
